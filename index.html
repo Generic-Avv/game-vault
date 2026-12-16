@@ -19,7 +19,7 @@
       <div class="nav-links" aria-label="Main navigation">
         <a class="active" href="#discover">Discover</a>
         <a href="#arcade">Arcade</a>
-        <a href="#sources">Sources</a>
+        <a href="#sources">Collections</a>
       </div>
       <button class="icon-button" id="themeButton" type="button" aria-label="Toggle theme">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.4-.02-.79-.07-1.17A7 7 0 0 1 12 3Z"/></svg>
@@ -31,10 +31,10 @@
         <div class="hero-copy">
           <p class="eyebrow"><span></span> Curated play, all in one place</p>
           <h1>Find your next<br /><em>high score.</em></h1>
-          <p class="lede">Explore hand-picked browser games and jump straight into five community game collections.</p>
+          <p class="lede">Explore hand-picked browser games and jump straight into quick, playable challenges.</p>
           <div class="hero-actions">
             <button class="primary-button" id="randomButton" type="button">Play something random <span>↗</span></button>
-            <a class="text-button" href="#sources">Browse sources <span>↓</span></a>
+            <a class="text-button" href="#sources">Browse collections <span>↓</span></a>
           </div>
         </div>
 
@@ -92,7 +92,7 @@
         <div class="section-heading">
           <div>
             <p class="section-kicker">GAME COLLECTIONS</p>
-            <h2>Explore the sources</h2>
+            <h2>Browse by category</h2>
           </div>
         </div>
         <div class="source-grid" id="sourceGrid"></div>
@@ -109,7 +109,7 @@
           <button class="dialog-close" id="dialogClose" type="button" aria-label="Close">×</button>
         </div>
         <div class="game-stage" id="gameStage">
-          <iframe id="gameFrame" title="Game" allowfullscreen></iframe>
+          <div class="local-game" id="localGame"></div>
         </div>
       </div>
     </dialog>

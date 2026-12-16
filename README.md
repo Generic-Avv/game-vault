@@ -1,2 +1,2 @@
 # game-vault
-A curated browser game hub.
+A curated, responsive browser game hub with eight arcade cards and four playable local mini-games.
