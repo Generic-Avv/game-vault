@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090b12" />
+    <title>Game Vault</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23dfff58'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Arial' font-weight='700' font-size='22' fill='%23111'%3EGV%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <nav class="nav">
+      <a class="brand" href="#" aria-label="Game Vault home">
+        <span class="brand-mark">GV</span>
+        <span>Game Vault</span>
+      </a>
+      <div class="nav-links" aria-label="Main navigation">
+        <a class="active" href="#discover">Discover</a>
+        <a href="#arcade">Arcade</a>
+        <a href="#sources">Sources</a>
+      </div>
+      <button class="icon-button" id="themeButton" type="button" aria-label="Toggle theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.4-.02-.79-.07-1.17A7 7 0 0 1 12 3Z"/></svg>
+      </button>
+    </nav>
+
+    <main>
+      <section class="hero" id="discover">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Curated play, all in one place</p>
+          <h1>Find your next<br /><em>high score.</em></h1>
+          <p class="lede">Explore hand-picked browser games and jump straight into five community game collections.</p>
+          <div class="hero-actions">
+            <button class="primary-button" id="randomButton" type="button">Play something random <span>↗</span></button>
+            <a class="text-button" href="#sources">Browse sources <span>↓</span></a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Featured arcade art">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="float-card card-top">
+            <div class="mini-avatar">1</div>
+            <div><strong>Neon Racer</strong><small>Quick play</small></div>
+            <span class="live-dot"></span>
+          </div>
+          <div class="game-window">
+            <div class="window-top"><span></span><span></span><span></span></div>
+            <div class="window-grid">
+              <div class="grid-road"></div>
+              <div class="grid-car">
+                <i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+          </div>
+          <div class="float-card card-bottom">
+            <span class="trophy">★</span>
+            <div><small>DAILY BEST</small><strong>12,840</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="filter-bar" aria-label="Game filters">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+          <input id="searchInput" type="search" placeholder="Search games" aria-label="Search games" />
+          <kbd>/</kbd>
+        </div>
+        <div class="chips" id="chips">
+          <button class="chip active" type="button" data-filter="all">All</button>
+          <button class="chip" type="button" data-filter="arcade">Arcade</button>
+          <button class="chip" type="button" data-filter="puzzle">Puzzle</button>
+          <button class="chip" type="button" data-filter="racing">Racing</button>
+          <button class="chip" type="button" data-filter="classic">Classic</button>
+        </div>
+      </section>
+
+      <section class="section" id="arcade">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">PLAY NOW</p>
+            <h2>Trending games</h2>
+          </div>
+          <button class="view-button" id="viewAllButton" type="button">View all <span>→</span></button>
+        </div>
+        <div class="game-grid" id="gameGrid"></div>
+      </section>
+
+      <section class="section sources-section" id="sources">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">GAME COLLECTIONS</p>
+            <h2>Explore the sources</h2>
+          </div>
+        </div>
+        <div class="source-grid" id="sourceGrid"></div>
+      </section>
+    </main>
+
+    <dialog id="gameDialog">
+      <div class="dialog-shell">
+        <div class="dialog-header">
+          <div>
+            <p id="dialogCategory"></p>
+            <h2 id="dialogTitle"></h2>
+          </div>
+          <button class="dialog-close" id="dialogClose" type="button" aria-label="Close">×</button>
+        </div>
+        <div class="game-stage" id="gameStage">
+          <iframe id="gameFrame" title="Game" allowfullscreen></iframe>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
